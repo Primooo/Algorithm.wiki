@@ -1,1 +1,1 @@
-Welcome to the Algorithm wiki!
+기술 면접 대비 Wiki 정리
